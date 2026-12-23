@@ -1,7 +1,1 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "minecraft:item/netherite_boots",
-    "layer1": "than:item/than_boots"
-  }
-}
+{"parent": "minecraft:item/generated", "textures": {"layer0": "than:item/than_boots"}}

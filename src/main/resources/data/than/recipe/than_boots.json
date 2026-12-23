@@ -5,6 +5,19 @@
     "minecraft:nether_star"
   ],
   "result": {
-    "id": "than:than_boots"
+    "id": "than:than_boots",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:protection": 10,
+        "minecraft:feather_falling": 10,
+        "minecraft:depth_strider": 3,
+        "minecraft:soul_speed": 5,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:ngan_ha": 5,
+        "than:tinh_tu": 5,
+        "than:trong_luc": 5
+      }
+    }
   }
 }

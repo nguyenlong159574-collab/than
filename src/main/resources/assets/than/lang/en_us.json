@@ -1,8 +1,22 @@
 {
-  "item.than.than_helmet": "Mũ Thần",
-  "item.than.than_chestplate": "Giáp Thần",
-  "item.than.than_leggings": "Quần Thần",
-  "item.than.than_boots": "Giày Thần",
-  "item.than.than_sword": "Kiếm Thần",
-  "item.than.than_axe": "Rìu Thần"
+  "item.than.than_helmet": "Mũ Vũ Trụ",
+  "item.than.than_chestplate": "Giáp Cánh Vũ Trụ",
+  "item.than.than_leggings": "Quần Vũ Trụ",
+  "item.than.than_boots": "Giày Vũ Trụ",
+  "item.than.than_sword": "Kiếm Vũ Trụ",
+  "item.than.than_axe": "Rìu Vũ Trụ",
+  "item.than.quy_helmet": "Mũ Quỷ Dữ",
+  "item.than.quy_chestplate": "Giáp Cánh Quỷ Dữ",
+  "item.than.quy_leggings": "Quần Quỷ Dữ",
+  "item.than.quy_boots": "Giày Quỷ Dữ",
+  "item.than.quy_sword": "Kiếm Quỷ Dữ",
+  "item.than.quy_axe": "Rìu Quỷ Dữ",
+  "enchantment.than.ngan_ha": "Sinh Lực Ngân Hà",
+  "enchantment.than.tinh_tu": "Bước Chân Tinh Tú",
+  "enchantment.than.trong_luc": "Phản Trọng Lực",
+  "enchantment.than.sao_bang": "Sao Băng",
+  "enchantment.than.cuong_no": "Cuồng Nộ Quỷ Vương",
+  "enchantment.than.loi_dia_nguc": "Lõi Địa Ngục",
+  "enchantment.than.gai_dia_nguc": "Gai Địa Ngục",
+  "enchantment.than.doat_hon": "Đoạt Hồn"
 }

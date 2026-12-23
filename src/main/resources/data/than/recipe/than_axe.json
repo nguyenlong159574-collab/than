@@ -5,6 +5,16 @@
     "minecraft:nether_star"
   ],
   "result": {
-    "id": "than:than_axe"
+    "id": "than:than_axe",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 10,
+        "minecraft:efficiency": 10,
+        "minecraft:fortune": 5,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:sao_bang": 5
+      }
+    }
   }
 }

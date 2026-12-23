@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:netherite_sword",
+    "minecraft:wither_skeleton_skull"
+  ],
+  "result": {
+    "id": "than:quy_sword",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 10,
+        "minecraft:looting": 6,
+        "minecraft:sweeping_edge": 5,
+        "minecraft:fire_aspect": 5,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:doat_hon": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:netherite_helmet",
+    "minecraft:wither_skeleton_skull"
+  ],
+  "result": {
+    "id": "than:quy_helmet",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:protection": 10,
+        "minecraft:respiration": 5,
+        "minecraft:aqua_affinity": 1,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:cuong_no": 5,
+        "than:loi_dia_nguc": 1,
+        "than:gai_dia_nguc": 5
+      }
+    }
+  }
+}

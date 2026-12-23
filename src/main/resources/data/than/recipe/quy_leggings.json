@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:netherite_leggings",
+    "minecraft:wither_skeleton_skull"
+  ],
+  "result": {
+    "id": "than:quy_leggings",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:protection": 10,
+        "minecraft:swift_sneak": 5,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:cuong_no": 5,
+        "than:loi_dia_nguc": 1,
+        "than:gai_dia_nguc": 5
+      }
+    }
+  }
+}

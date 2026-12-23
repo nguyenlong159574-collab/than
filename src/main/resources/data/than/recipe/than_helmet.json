@@ -5,6 +5,16 @@
     "minecraft:nether_star"
   ],
   "result": {
-    "id": "than:than_helmet"
+    "id": "than:than_helmet",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:protection": 10,
+        "minecraft:respiration": 5,
+        "minecraft:aqua_affinity": 1,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:ngan_ha": 5
+      }
+    }
   }
 }

@@ -1,0 +1,34 @@
+{
+  "description": {
+    "translate": "enchantment.than.tinh_tu"
+  },
+  "supported_items": "#than:vu_tru_feet",
+  "weight": 1,
+  "max_level": 5,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 40,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "armor"
+  ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "than:tinh_tu",
+        "attribute": "minecraft:movement_speed",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.04,
+          "per_level_above_first": 0.04
+        },
+        "operation": "add_multiplied_base"
+      }
+    ]
+  }
+}

@@ -1,7 +1,1 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "minecraft:item/netherite_chestplate",
-    "layer1": "than:item/than_chestplate"
-  }
-}
+{"parent": "minecraft:item/generated", "textures": {"layer0": "than:item/than_chestplate"}}

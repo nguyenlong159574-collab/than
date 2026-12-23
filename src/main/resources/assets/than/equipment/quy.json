@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "than:quy"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "than:quy"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "than:quy"
+      }
+    ]
+  }
+}

@@ -5,6 +5,16 @@
     "minecraft:nether_star"
   ],
   "result": {
-    "id": "than:than_leggings"
+    "id": "than:than_leggings",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:protection": 10,
+        "minecraft:swift_sneak": 5,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:ngan_ha": 5,
+        "than:tinh_tu": 5
+      }
+    }
   }
 }

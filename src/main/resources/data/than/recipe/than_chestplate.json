@@ -5,6 +5,15 @@
     "minecraft:nether_star"
   ],
   "result": {
-    "id": "than:than_chestplate"
+    "id": "than:than_chestplate",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:protection": 10,
+        "minecraft:thorns": 5,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:ngan_ha": 5
+      }
+    }
   }
 }

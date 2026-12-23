@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:netherite_axe",
+    "minecraft:wither_skeleton_skull"
+  ],
+  "result": {
+    "id": "than:quy_axe",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 10,
+        "minecraft:efficiency": 10,
+        "minecraft:fortune": 5,
+        "minecraft:unbreaking": 10,
+        "minecraft:mending": 1,
+        "than:doat_hon": 5
+      }
+    }
+  }
+}

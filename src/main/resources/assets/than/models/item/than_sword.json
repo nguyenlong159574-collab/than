@@ -1,7 +1,1 @@
-{
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "minecraft:item/netherite_sword",
-    "layer1": "than:item/than_sword"
-  }
-}
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "than:item/than_sword"}, "display": {"thirdperson_righthand": {"rotation": [0, -90, 55], "translation": [0, 9, 0.5], "scale": [1.9, 1.9, 1.2]}, "firstperson_righthand": {"rotation": [0, -90, 25], "translation": [1.13, 5, 0.5], "scale": [1.05, 1.05, 1.05]}, "thirdperson_lefthand": {"rotation": [0, 90, -55], "translation": [0, 9, 0.5], "scale": [1.9, 1.9, 1.2]}, "firstperson_lefthand": {"rotation": [0, 90, -25], "translation": [1.13, 5, 0.5], "scale": [1.05, 1.05, 1.05]}}}
